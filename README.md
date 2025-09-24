@@ -314,11 +314,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-For questions or suggestions, please open an issue in the repository or contact [your.email@example.com](mailto:your.email@example.com).
+For questions or suggestions, please open an issue in the repository or contact [your.email@example.com](pranavbansode2604@gmail.com).
 
 ---
 
 <div align="center">
   <p>Made with ❤️ for SvaraAI</p>
   <p>© 2023 SvaraAI. All rights reserved.</p>
+
 </div>
