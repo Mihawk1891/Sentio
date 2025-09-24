@@ -1,0 +1,31 @@
+{
+  "model_type": "TF-IDF + LogisticRegression",
+  "training_date": "2025-09-24T20:44:12.637504",
+  "data_size": 2129,
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "class_distribution": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 20000,
+    "test_size": 0.2,
+    "random_state": 42,
+    "max_iter": 200,
+    "C": 1.0
+  },
+  "performance": {
+    "accuracy": 0.9859154929577465,
+    "f1_macro": 0.9859461360636552,
+    "f1_weighted": 0.9859461360636553
+  }
+}
