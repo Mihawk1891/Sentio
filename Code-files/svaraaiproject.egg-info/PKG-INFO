@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: svaraaiproject
+Version: 0.1
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: joblib
+Requires-Dist: transformers
+Requires-Dist: torch
+Requires-Dist: spacy
+Requires-Dist: datasets
+Requires-Dist: evaluate
+Dynamic: requires-dist
